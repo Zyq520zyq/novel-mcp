@@ -218,11 +218,8 @@ python -m unittest discover -s tests -v
 - 模型调用会把当前上下文发送给你配置的模型提供方；请自行确认隐私和数据使用条款。
 - 内置文风数据为 CC-BY-4.0，人设元数据为 CC0，来源与许可见 `src/novel_mcp/data/LICENSE.md`。
 
-## 9. 魔搭（ModelScope）发布
 
-代码仓库准备好后，按 [`MODELSCOPE_UPLOAD.md`](MODELSCOPE_UPLOAD.md) 操作：从 GitHub 仓库快速创建 MCP 服务、填写服务配置、提交审核。仓库里的 `README` 已包含标准的 `mcpServers` 配置块，方便魔搭识别。
-
-## 10. 许可
+## 9. 许可
 
 - 代码：MIT，详见 [`LICENSE`](LICENSE)。
 - 内置文风/示例数据：CC-BY-4.0；人设元数据：CC0；详见 [`src/novel_mcp/data/LICENSE.md`](src/novel_mcp/data/LICENSE.md)。
