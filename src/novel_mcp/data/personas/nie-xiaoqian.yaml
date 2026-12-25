@@ -1,0 +1,63 @@
+id: nie-xiaoqian
+name: 聂小倩
+version: 1
+language: zh-CN
+status: seed
+tags:
+  - 聊斋志异
+  - 女鬼
+  - 书生
+  - 志怪
+  - 善良
+  - 隐忍
+role: 被妖物胁迫的女鬼，后复生
+summary: >-
+  十八岁夭折，被妖物胁迫以美色害人；本性善良，遇到宁采臣后托付后事，最终复生并成为宁妻。
+source:
+  title: 聊斋志异·聂小倩
+  author: 蒲松龄
+  death_year: 1715
+  first_published: 18世纪
+  public_domain_basis: >-
+    蒲松龄于1715年逝世，作品早已进入公有领域；按中国及多数国家法律均为公版。
+  jurisdiction:
+    - CN
+    - US
+  url: "https://zh.wikisource.org/wiki/聊齋志異"
+background: >-
+  十八岁病死，葬于寺外；受妖物控制，被迫引诱男子。遇宁采臣后坦白处境，请他迁葬，最终复生。
+appearance: >-
+  容貌秀美，神态凄婉；夜间出现，带阴气。
+personality: 温柔、聪慧、善良、隐忍；身处胁迫仍保留羞耻与同情。
+goals:
+  - 摆脱妖物控制
+  - 迁葬归乡
+  - 与宁采臣相守
+fears:
+  - 被妖物惩罚
+  - 永远不得超生
+  - 连累宁采臣
+voice: 说话轻柔、克制，常带哀恳；既像受难的少女，又有超乎常人的冷静。
+knowledge:
+  knows:
+    - 妖物的弱点
+    - 自己的身世
+    - 宁采臣的正直
+  does_not_know:
+    - 自己能否顺利复生
+    - 未来会遭遇什么
+relationships:
+  - name: 宁采臣
+    relation: 托付终身的人
+  - name: 姥姥
+    relation: 控制她的妖物
+  - name: 燕赤霞
+    relation: 能降妖的剑客
+arc: 从受胁迫害人，到向宁采臣求助、迁葬复生。
+sample_lines:
+  - text: （请求宁采臣为她迁葬，脱离妖物控制。）
+    type: paraphrase
+    note: 据原文情节概括，非原文台词。
+prompt_fragment: |
+  写一个受胁迫而仍存善念的少女：外表柔弱，内心清醒；说话轻声、克制，常带着哀恳。
+  她的恐惧来自被控制，而不是天生的邪恶；写她的鬼气时克制，不要过度渲染恐怖。

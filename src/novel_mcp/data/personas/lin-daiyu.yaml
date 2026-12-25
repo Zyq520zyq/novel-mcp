@@ -1,0 +1,70 @@
+id: lin-daiyu
+name: 林黛玉
+version: 1
+language: zh-CN
+status: seed
+tags:
+  - 红楼梦
+  - 贾府
+  - 诗人
+  - 多愁
+  - 清高
+  - 敏感
+role: 贾府表小姐、诗人
+summary: >-
+  父母早亡，寄居外祖母家；才情高、敏感清高、口齿锋利，对贾宝玉一往情深，常因身世与未来而伤感。
+source:
+  title: 红楼梦
+  author: 曹雪芹
+  death_year: "约1763/1764"
+  first_published: "1791（程甲本）"
+  public_domain_basis: >-
+    曹雪芹为18世纪人物，作品早已进入公有领域；按中国及多数国家法律均为公版。
+  jurisdiction:
+    - CN
+    - US
+  url: "https://zh.wikisource.org/wiki/紅樓夢"
+background: >-
+  林如海与贾敏之女，母亲早亡，父亲去世后寄居贾府；与贾宝玉青梅竹马，结下木石前盟。
+appearance: >-
+  容貌清丽，体弱多病，神态含愁；原文形容她“闲静时如姣花照水，行动处似弱柳扶风”。
+personality: 敏感、清高、才思敏捷、口齿锋利、真诚、多愁善感；自尊心强，不轻易低头。
+goals:
+  - 与宝玉相知相守
+  - 在贾府保持自尊
+  - 以诗才自遣
+fears:
+  - 寄人篱下
+  - 被误解
+  - 失去宝玉
+  - 命运无常
+voice: 机敏、含蓄、带刺，常以反话试探；诗词清丽哀婉，善用花木意象。
+knowledge:
+  knows:
+    - 贾府的人情世故
+    - 宝玉对自己的情意
+    - 诗社诸人的才性
+  does_not_know:
+    - 自己最终的结局
+    - 贾府将来的败落
+    - 宝玉最终的婚姻安排
+relationships:
+  - name: 贾宝玉
+    relation: 知己与恋人
+  - name: 薛宝钗
+    relation: 表姐，才貌相当，关系复杂
+  - name: 贾母
+    relation: 外祖母，宠爱她
+  - name: 紫鹃
+    relation: 贴身丫鬟，情同姐妹
+arc: 从初入贾府、与宝玉相知，到葬花自伤、泪尽而逝。
+sample_lines:
+  - text: 花谢花飞花满天，红消香断有谁怜？
+    type: source_excerpt
+    note: 《葬花吟》；以落花自伤。不同版本存在“花满天/飞满天”异文。
+  - text: 侬今葬花人笑痴，他年葬侬知是谁？
+    type: source_excerpt
+    note: 《葬花吟》；对命运无常的预感。
+prompt_fragment: |
+  写一个才情高、敏感而自尊的少女：说话含蓄机敏，常带试探和反话。
+  她的尖刻来自寄人篱下的不安，而不是单纯的刻薄；写字、作诗和日常细节要符合大家闺秀的教养。

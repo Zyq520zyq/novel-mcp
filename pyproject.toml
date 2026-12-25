@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-mcp"
+version = "0.1.0"
+description = "Local-first MCP server for outline-driven Chinese novel writing, with optional bring-your-own-key model tools."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "novel-mcp contributors" },
+]
+keywords = ["mcp", "novel", "writing", "agent", "model-context-protocol"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Markup",
+  "Topic :: Artistic Software",
+]
+dependencies = [
+  "mcp>=2.4,<3",
+  "httpx>=0.28,<1",
+  "PyYAML>=6.0,<7",
+]
+
+[project.scripts]
+novel-mcp = "novel_mcp.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Zyq520zyq/novel-mcp"
+Repository = "https://github.com/Zyq520zyq/novel-mcp"
+Issues = "https://github.com/Zyq520zyq/novel-mcp/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+novel_mcp = [
+  "data/*.jsonl",
+  "data/*.md",
+  "data/personas/*.yaml",
+]

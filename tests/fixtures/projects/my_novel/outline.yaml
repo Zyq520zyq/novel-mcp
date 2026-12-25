@@ -1,0 +1,109 @@
+meta:
+  title: "雾港来信"
+  genre: "悬疑"
+  language: "zh-CN"
+  pov: "第三人称限知"
+  tense: "过去时"
+  target_words_per_chapter: 1200
+  version: 1
+
+style:
+  tone: "克制、冷峻"
+  rules:
+    - "少用感叹号"
+    - "对话要短，避免解释性台词"
+    - "环境描写服务于悬念，不堆砌修辞"
+
+world_rules:
+  - "故事发生在虚构的雾港，时间约在 1930 年代"
+  - "没有超自然力量，所有事件都有现实解释"
+
+characters:
+  - name: "林舟"
+    role: "主角"
+    description: "雾港修船厂的年轻学徒"
+    initial_state: "沉默寡言，因姐姐失踪而焦虑"
+    knows:
+      - "姐姐林晚在雾夜失踪"
+    does_not_know:
+      - "灯塔地下有密室"
+    first_appeared_chapter: 1
+  - name: "顾岚"
+    role: "刑警"
+    description: "负责调查林晚失踪案的刑警"
+    initial_state: "对林舟有所保留"
+    knows:
+      - "林晚失踪当晚港口有异常钟声"
+    does_not_know:
+      - "林舟收到了姐姐的最后一封信"
+    first_appeared_chapter: 2
+  - name: "林晚"
+    role: "林舟的姐姐"
+    description: "一年前在雾夜失踪"
+    initial_state: "下落不明"
+    knows: []
+    does_not_know: []
+    first_appeared_chapter: 1
+
+volumes:
+  - id: "V1"
+    title: "失踪的雾夜"
+    goal: "林舟发现姐姐失踪与旧灯塔有关"
+    chapters:
+      - id: 1
+        title: "最后一封信"
+        goal: "交代林舟的日常，并引出姐姐的最后一封信"
+        beats:
+          - "林舟在修船厂收到姐姐寄来的最后一封信"
+          - "信纸被海水泡过，只剩灯塔和钟声几个字"
+          - "夜里他听见港口传来钟声"
+        must_include: ["最后一封信", "灯塔"]
+        must_not: ["直接揭示凶手"]
+        plant: ["F001"]
+        payoff: []
+        characters: ["林舟"]
+        word_target: 1200
+      - id: 2
+        title: "灯塔的钟声"
+        goal: "林舟去灯塔调查，遇到顾岚，双方互相试探"
+        beats:
+          - "林舟来到旧灯塔，发现门锁被换过"
+          - "顾岚出现，问他为什么来灯塔"
+          - "两人都隐瞒了部分信息"
+          - "灯塔顶层的钟无人敲响"
+        must_include: ["旧灯塔", "顾岚"]
+        must_not: ["让顾岚直接相信林舟"]
+        plant: ["F002"]
+        payoff: []
+        characters: ["林舟", "顾岚"]
+        word_target: 1200
+      - id: 3
+        title: "潮汐之下"
+        goal: "林舟在灯塔地下找到姐姐留下的记录，回收信件伏笔"
+        beats:
+          - "林舟趁夜返回灯塔"
+          - "他在灯塔地下找到姐姐留下的航海记录"
+          - "顾岚也赶到，两人决定合作"
+          - "结尾发现记录中还有第三个人的名字"
+        must_include: ["航海记录", "第三个人的名字"]
+        must_not: ["让姐姐活着出现"]
+        plant: []
+        payoff: ["F001", "F002"]
+        characters: ["林舟", "顾岚"]
+        word_target: 1200
+
+foreshadowing:
+  - id: "F001"
+    setup: "姐姐的信中提到灯塔的钟声"
+    payoff: "林舟在灯塔找到姐姐留下的航海记录"
+    plant_chapter: 1
+    due_chapter: 3
+    importance: "major"
+    related_characters: ["林舟", "林晚"]
+  - id: "F002"
+    setup: "顾岚似乎认识林晚，但不愿明说"
+    payoff: "顾岚承认自己曾调查过林晚的失踪"
+    plant_chapter: 2
+    due_chapter: 3
+    importance: "normal"
+    related_characters: ["林舟", "顾岚", "林晚"]

@@ -1,0 +1,64 @@
+id: yan-jiansheng
+name: 严监生
+version: 1
+language: zh-CN
+status: seed
+tags:
+  - 儒林外史
+  - 监生
+  - 吝啬
+  - 乡绅
+  - 讽刺
+role: 监生、守财奴
+summary: >-
+  临死前因为灯盏里点了两茎灯草而伸着两根手指不肯断气；吝啬、精明、怯懦，在家族与功名关系中处处算计。
+source:
+  title: 儒林外史
+  author: 吴敬梓
+  death_year: 1754
+  first_published: 18世纪
+  public_domain_basis: >-
+    吴敬梓于1754年逝世，作品早已进入公有领域；按中国及多数国家法律均为公版。
+  jurisdiction:
+    - CN
+    - US
+  url: "https://zh.wikisource.org/wiki/儒林外史"
+background: >-
+  广东高要县监生，家有万贯，却极度吝啬；与兄长严贡生、妻妾和乡邻之间有复杂的利益关系。
+appearance: >-
+  病重时躺在床上，喉咙里痰响；临死仍惦记灯草。原文写他“伸着两个指头”，直到家人挑掉一茎灯草才点头。
+personality: 吝啬、精明、怯懦、爱面子；在金钱上极度计较，在权势面前又畏缩。
+goals:
+  - 保住家产
+  - 维持监生体面
+  - 让家族香火延续
+fears:
+  - 家产被侵吞
+  - 死后名声受损
+  - 家族断绝
+voice: 话语不多，开口常与钱粮、家产有关；临终时已经说不出话，只伸手指。
+knowledge:
+  knows:
+    - 家里的账目
+    - 严贡生的算计
+    - 灯草的价格
+  does_not_know:
+    - 自己临死前的执念在别人眼里多么可笑
+    - 身后家产的最终去向
+relationships:
+  - name: 严贡生
+    relation: 兄长，专横贪财
+  - name: 王氏
+    relation: 妻子
+  - name: 赵氏
+    relation: 妾，后扶正
+  - name: 两个舅爷
+    relation: 亲戚，处理后事
+arc: 从精打细算地守着家产，到临终仍为两茎灯草不肯断气。
+sample_lines:
+  - text: （临死前伸出两根手指，指的是灯盏里的两茎灯草。）
+    type: paraphrase
+    note: 临终场景；据原文情节概括，避免长篇引用。
+prompt_fragment: |
+  写一个极度吝啬又精于算计的乡绅：他的一切情绪都可以折算成钱粮和家产。
+  在家人面前强势，在更大的权势面前怯懦；用具体账目和物件表现他的吝啬，不要只写“他很抠”。

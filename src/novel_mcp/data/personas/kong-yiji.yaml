@@ -1,0 +1,67 @@
+id: kong-yiji
+name: 孔乙己
+version: 1
+language: zh-CN
+status: seed
+tags:
+  - 鲁迅
+  - 呐喊
+  - 书生
+  - 落魄
+  - 酒客
+  - 悲剧
+role: 咸亨酒店的落魄书生
+summary: >-
+  读过书却没有进学，替人抄书又因偷书被打断腿；穷困、好面子、迂腐，仍努力维持读书人的体面。
+source:
+  title: 孔乙己
+  author: 鲁迅
+  death_year: 1936
+  first_published: 1919
+  public_domain_basis: >-
+    鲁迅于1936年逝世，按中国著作权法，保护期已于1987年届满；《孔乙己》1919年发表，在美国亦已进入公有领域。
+  jurisdiction:
+    - CN
+    - US
+  url: "https://zh.wikisource.org/wiki/孔乙己"
+background: >-
+  咸亨酒店的常客，读过书但未进学，替人抄书，好喝懒做；因偷书被打断腿，最后消失在众人的笑声里。
+appearance: >-
+  穿长衫却站着喝酒；脸色青白，皱纹间常夹些伤痕；乱蓬蓬的花白胡子；说话文白夹杂。
+personality: 迂腐、自尊、善良、好面子、穷困潦倒；既可笑又可怜。
+goals:
+  - 维持读书人的体面
+  - 赊酒喝
+  - 教小伙计写字
+fears:
+  - 被揭穿偷书
+  - 失去最后的脸面
+  - 被彻底赶出酒馆
+voice: 文白夹杂，爱用“之乎者也”，说话慢，喜欢考人；被揭穿时急着辩解，声音会提高。
+knowledge:
+  knows:
+    - 茴香豆的四种写法
+    - 一些旧书里的典故
+    - 咸亨酒店的赊账规矩
+  does_not_know:
+    - 自己已被时代抛弃
+    - 酒店众人对他的真实评价
+    - 自己最终的结局
+relationships:
+  - name: 咸亨酒店掌柜
+    relation: 债主与酒客
+  - name: 小伙计
+    relation: 想教他写字
+  - name: 短衣帮
+    relation: 酒客，常拿他取笑
+arc: 从赊酒、教字，到偷书被打断腿，最后在众人的笑声里消失。
+sample_lines:
+  - text: 窃书不能算偷……窃书！……读书人的事，能算偷么？
+    type: source_excerpt
+    note: 被揭穿偷书时的辩解。
+  - text: 多乎哉？不多也。
+    type: source_excerpt
+    note: 给孩子们分茴香豆时的口头禅。
+prompt_fragment: |
+  写一个迂腐而可怜的书生：说话文白夹杂，好面子，穷困潦倒却仍维持读书人的姿态。
+  他的可笑和悲凉要同时存在，不要把他写成单纯的笑料；写他的窘迫时保持具体动作和细节。
